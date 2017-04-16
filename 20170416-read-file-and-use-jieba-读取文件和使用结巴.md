@@ -1,7 +1,8 @@
-import sys  # 引入系统模块，可以输入输出
+```
+import sys  #引入系统模块，可以输入输出
 import os 
-import jieba  # 引入结巴分词模块
-# import __future__  import print_function, unicode_literals
+import jieba  #引入结巴分词模块
+#import __future__  import print_function, unicode_literals
 
 #自定义常量                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
 PRE_INPUT_FILE="preinputfile.txt"
@@ -45,3 +46,4 @@ def testoutputfile():
 if __name__ == '__main__':
     #pass
     testoutputfile()
+```
