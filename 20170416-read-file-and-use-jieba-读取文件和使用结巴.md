@@ -47,3 +47,4 @@ if __name__ == '__main__':
     #pass
     testoutputfile()
 ```
+http://blog.csdn.net/huludan/article/details/51674416
