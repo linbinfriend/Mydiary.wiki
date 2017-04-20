@@ -1,5 +1,8 @@
 机器学习20170410
 
+### how to install pip
+`sudo easy_install pip `
+
 如何安装结巴（jieba）
 > BindeiMac:~Rex $ sudo easy_install jieba
 > Searching for jieba
