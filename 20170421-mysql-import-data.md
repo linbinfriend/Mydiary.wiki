@@ -32,7 +32,6 @@ LOAD DATA LOCAL INFILE 'd://exportedtest2.csv' INTO TABLE usertable fields termi
 sudo cp /usr/local/mysql/support-files/my-default.cnf /etc/my.cnf
 sudo vi /etc/my.cnf
 
-=======================
 sh-3.2# ls
 magic			mysql-log-rotate	mysqld_multi.server
 my-default.cnf		mysql.server
@@ -47,7 +46,6 @@ my.cnf
 sh-3.2# pwd
 /usr/local/mysql/etc
 sh-3.2# vi my.cnf
-======================
 
 [client]部分加入：
 default-character-set=utf8
