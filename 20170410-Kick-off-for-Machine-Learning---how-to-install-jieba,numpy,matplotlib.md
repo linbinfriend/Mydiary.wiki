@@ -1,4 +1,4 @@
-机器学习20170410
+# 最新更新 2017.4.25
 
 ### how to install pip
 `sudo easy_install pip `
