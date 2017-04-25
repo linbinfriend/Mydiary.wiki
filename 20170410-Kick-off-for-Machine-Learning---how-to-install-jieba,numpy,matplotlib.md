@@ -3,6 +3,10 @@
 ### how to install pip
 `sudo easy_install pip `
 
+### pip通过代理服务器在内网的安装方式：
+sudo pip --proxy=http://username:password@proxyURL:portNumber install jieba
+
+
 如何安装结巴（jieba）
 > BindeiMac:~Rex $ sudo easy_install jieba
 > Searching for jieba
