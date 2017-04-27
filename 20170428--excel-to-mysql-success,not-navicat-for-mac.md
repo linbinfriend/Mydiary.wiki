@@ -15,8 +15,8 @@ import os,sys
 
 #数据库全局配置
 config= {
-    'user':'linbin',
-    'password':'linbin',
+    'user':'XXXX',
+    'password':'XXXX',
     'host':'127.0.0.1',
     'database':'problem',
     'raise_on_warnings':True,
