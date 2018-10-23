@@ -3,3 +3,13 @@
 如果是1个座席，费用是768美元/年
 
 
+freshdesk
+start your 21-day free trial
+
+帐号一：
+linbinfriend@qq.com
+linbinfriend.zendesk.com
+
+帐号二：
+namelb@163.com
+namelb.zendesk.com
