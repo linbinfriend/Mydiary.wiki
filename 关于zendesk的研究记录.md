@@ -89,6 +89,23 @@ Configuring complex processes or complex user roles with Zendesk's product is di
 Zendesk focuses on simpler deployment environments, leaving the task of more-complex integrations to partners. Gartner has detected no significant trend for major system integrators or CRM consultancies to build Zendesk practices.
 
 
+Zendesk
+Zendesk has grown to support 70,000 customers across the world, 80% of which, we estimate, have small implementations for fewer than 20 users. During 2015 and 2016, Gartner has, however, seen instances of Zendesk deployments for between 100 and 250 users. Zendesk is a publicly traded company that now has more than 1,200 employees and over $200 million in annual revenue, and a revenue growth rate in excess of 60%. Its product has a cloud-based SaaS subscription model and appeals primarily to entities with midsize support organizations. Zendesk has several product packages, but we evaluated only the Enterprise package for this Magic Quadrant.
+
+Strengths
+* Zendesk offers an intuitive user interface. It is simple to set up, and its responsive design allows for deployment on websites, on mobile apps and in CECs.
+* The addition of analytics, satisfaction prediction and advanced voice capabilities, as well as better testing and diagnostic tools, and security monitoring and reporting features, has improved Zendesk's product.
+* The product's components are viewed by reference customers as offering good value for money, especially for support centers of between 20 and 400 users where deep business process modeling and industry templates are not essential.
+* SaaS architecture enables Zendesk's product to be deployed in most of the world's key markets.
+* Zendesk has good presence in Western Europe and the U.S. It also has offices in Australia, Brazil, Japan and Singapore.
+
+Cautions
+* Zendesk's product received low scores from reference customers for its social media engagement, enterprise feedback management, advanced knowledge management and complex email workflow management.
+* We were unable to validate Zendesk's solution for large and/or complex customer support organizations (those with a high volume of interactions and five or more integration points with live data from legacy systems). Prospective customers should demand industry-, geography- and process-specific references before proceeding.
+* Configuring complex processes with Zendesk's product is difficult. It is also hard to create complex support teams — the routing and escalation rules pose a challenge — and to support multiple organizations within a single instance. We have yet to see a Zendesk reference for a global, "follow the sun" implementation.
+* Companies requiring business process change should know that Gartner has detected no significant trend for major system integrators and CRM consultancies to build Zendesk practices.
+
+
 
 
 
