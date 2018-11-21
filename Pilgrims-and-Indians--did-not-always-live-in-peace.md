@@ -7,3 +7,7 @@ it will be says that American have been 400 year history.
 
 New exhibits aim to show how the Wampanoag were later cheated and enslaved.
 
+slump 暴跌
+plunge 跳水
+
+
